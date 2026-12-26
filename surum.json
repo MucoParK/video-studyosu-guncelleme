@@ -1,0 +1,14 @@
+{
+ "version": "0.4.0",
+ "file": "VideoStudyosu-0.4.0.exe",
+ "size": 9718191,
+ "sha256": "7bd9511a0d754b118c95a0d22879d915b5c97c6e151382c180149adb0b79d17b",
+ "notes": [
+  "Program videolardan öğreniyor",
+  "Girişler denetleniyor",
+  "Seriler ve oynatma listeleri",
+  "Başka dillerde başlık, açıklama ve altyazı",
+  "Para kazanma sayacı",
+  "Program kendini güncelliyor"
+ ]
+}
