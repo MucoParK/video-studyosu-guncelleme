@@ -1,12 +1,12 @@
 {
- "version": "0.5.2",
- "file": "VideoStudyosu-0.5.2.exe",
- "size": 9829031,
- "sha256": "d13328383ecdebe7c9f0f411f5ef725a167a8b59fbe17ebbf5f7d81259e54478",
+ "version": "0.6.0",
+ "file": "VideoStudyosu-0.6.0.exe",
+ "size": 9830707,
+ "sha256": "62c56b580ef4af8a7efccd38ad5e956bcf2d3205f05cdc4c48c4f1e54470be97",
  "notes": [
-  "Google'ın günlük hakkı dolunca İngilizce ve Türkçe altyazı kaybolmaz, hak yenilenince eklenir",
-  "Diller, yeni videoların hakkını tüketmez",
-  "Hakkın ne zaman yenileneceği videonun sayfasında yazar",
-  "Videonun sayfasında dillerin durumu ve \"Dilleri şimdi ekle\" düğmesi"
+  "Kapaklar videonun kendi sahnelerinden yapılır, üstünde konunun adı yazar",
+  "Konular herkesin bildiği şeylerin içinden, pek sorulmamış sorulardan seçilir",
+  "Bilinen isim başlıkta geçer",
+  "Eski videolar için de yeni kapak yapılabilir"
  ]
 }
