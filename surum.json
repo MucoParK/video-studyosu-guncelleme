@@ -1,12 +1,12 @@
 {
- "version": "0.5.1",
- "file": "VideoStudyosu-0.5.1.exe",
- "size": 9828251,
- "sha256": "c85d91a70022ffe15e92e922d186519ec963c51fd65a064ba1a4ee33b718cb3d",
+ "version": "0.5.2",
+ "file": "VideoStudyosu-0.5.2.exe",
+ "size": 9829031,
+ "sha256": "d13328383ecdebe7c9f0f411f5ef725a167a8b59fbe17ebbf5f7d81259e54478",
  "notes": [
-  "Videonun sayfasında dillerin durumu yazar: sırada, ekleniyor, bekliyor ya da neden eklenemediği",
-  "\"Dilleri şimdi ekle\" düğmesi",
-  "Bir satırı eksik çevrilen dil artık atlanmaz, yalnızca eksik satır yeniden istenir",
-  "Bir videodaki hata öteki videoların dillerini bekletmez"
+  "Google'ın günlük hakkı dolunca İngilizce ve Türkçe altyazı kaybolmaz, hak yenilenince eklenir",
+  "Diller, yeni videoların hakkını tüketmez",
+  "Hakkın ne zaman yenileneceği videonun sayfasında yazar",
+  "Videonun sayfasında dillerin durumu ve \"Dilleri şimdi ekle\" düğmesi"
  ]
 }
