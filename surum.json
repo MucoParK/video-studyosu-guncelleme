@@ -1,13 +1,12 @@
 {
- "version": "0.5.0",
- "file": "VideoStudyosu-0.5.0.exe",
- "size": 9827071,
- "sha256": "11da5f086d5104d57aafe15fb197a01ed0a873f00d5995fce63a675b25c34d95",
+ "version": "0.5.1",
+ "file": "VideoStudyosu-0.5.1.exe",
+ "size": 9828251,
+ "sha256": "c85d91a70022ffe15e92e922d186519ec963c51fd65a064ba1a4ee33b718cb3d",
  "notes": [
-  "Üç yeni video tipi: Harita anlatımı, Sıralama, Sen oradasın",
-  "Tipi sen seçince tipe uygun konular önerilir",
-  "Konu tipe uymuyorsa program uyarır ve uygun tipi söyler",
-  "Seçim yapmazsan program karar verir, aynı tip art arda gelmez",
-  "Gelişim sayfasında tipler karşılaştırılır"
+  "Videonun sayfasında dillerin durumu yazar: sırada, ekleniyor, bekliyor ya da neden eklenemediği",
+  "\"Dilleri şimdi ekle\" düğmesi",
+  "Bir satırı eksik çevrilen dil artık atlanmaz, yalnızca eksik satır yeniden istenir",
+  "Bir videodaki hata öteki videoların dillerini bekletmez"
  ]
 }
