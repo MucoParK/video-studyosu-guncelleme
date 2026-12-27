@@ -1,14 +1,13 @@
 {
- "version": "0.4.0",
- "file": "VideoStudyosu-0.4.0.exe",
- "size": 9718191,
- "sha256": "7bd9511a0d754b118c95a0d22879d915b5c97c6e151382c180149adb0b79d17b",
+ "version": "0.5.0",
+ "file": "VideoStudyosu-0.5.0.exe",
+ "size": 9827071,
+ "sha256": "11da5f086d5104d57aafe15fb197a01ed0a873f00d5995fce63a675b25c34d95",
  "notes": [
-  "Program videolardan öğreniyor",
-  "Girişler denetleniyor",
-  "Seriler ve oynatma listeleri",
-  "Başka dillerde başlık, açıklama ve altyazı",
-  "Para kazanma sayacı",
-  "Program kendini güncelliyor"
+  "Üç yeni video tipi: Harita anlatımı, Sıralama, Sen oradasın",
+  "Tipi sen seçince tipe uygun konular önerilir",
+  "Konu tipe uymuyorsa program uyarır ve uygun tipi söyler",
+  "Seçim yapmazsan program karar verir, aynı tip art arda gelmez",
+  "Gelişim sayfasında tipler karşılaştırılır"
  ]
 }
