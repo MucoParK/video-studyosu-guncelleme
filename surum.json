@@ -1,10 +1,10 @@
 {
- "version": "0.6.1",
- "file": "VideoStudyosu-0.6.1.exe",
- "size": 9831261,
- "sha256": "cb025514fb954afaf7e89d2375b39f2f4156bb0ad75cb649b0d21de3cc898a94",
+ "version": "0.6.2",
+ "file": "VideoStudyosu-0.6.2.exe",
+ "size": 9831536,
+ "sha256": "435dbb8c8bdfcae521e6dae740fd4ce611d170841050e86a4f9b183b3ffebe5e",
  "notes": [
-  "Video çizilirken görünmez tarayıcı kapanırsa program yenisini açıp kaldığı yerden sürer",
-  "Harita videolarında az bellekli bilgisayarlarda durma sorunu için"
+  "Ayrıntılı haritası olan videoların çizilirken durması düzeltildi",
+  "Harita videoları boş belleğe göre daha az pencereyle çizilir"
  ]
 }
