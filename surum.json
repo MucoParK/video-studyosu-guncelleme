@@ -1,10 +1,11 @@
 {
- "version": "0.6.2",
- "file": "VideoStudyosu-0.6.2.exe",
- "size": 9831536,
- "sha256": "435dbb8c8bdfcae521e6dae740fd4ce611d170841050e86a4f9b183b3ffebe5e",
+ "version": "0.6.3",
+ "file": "VideoStudyosu-0.6.3.exe",
+ "size": 9763267,
+ "sha256": "1c0e18516850e8c9f769ca52ba0a1ffd4516fb71ceefdb17f584b81350acca4e",
  "notes": [
-  "Ayrıntılı haritası olan videoların çizilirken durması düzeltildi",
-  "Harita videoları boş belleğe göre daha az pencereyle çizilir"
+  "Harita ve belgesel videoları artık haritayla değil, yakın çizimlerle açılır",
+  "Başlık yazısı hikâye başlayınca gelir, ilk 30 saniyede arka plan bilgisi anlatılmaz",
+  "Yakın çekimde haritadaki figürler daha büyük"
  ]
 }
