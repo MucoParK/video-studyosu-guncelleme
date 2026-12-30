@@ -1,12 +1,10 @@
 {
- "version": "0.6.0",
- "file": "VideoStudyosu-0.6.0.exe",
- "size": 9830707,
- "sha256": "62c56b580ef4af8a7efccd38ad5e956bcf2d3205f05cdc4c48c4f1e54470be97",
+ "version": "0.6.1",
+ "file": "VideoStudyosu-0.6.1.exe",
+ "size": 9831261,
+ "sha256": "cb025514fb954afaf7e89d2375b39f2f4156bb0ad75cb649b0d21de3cc898a94",
  "notes": [
-  "Kapaklar videonun kendi sahnelerinden yapılır, üstünde konunun adı yazar",
-  "Konular herkesin bildiği şeylerin içinden, pek sorulmamış sorulardan seçilir",
-  "Bilinen isim başlıkta geçer",
-  "Eski videolar için de yeni kapak yapılabilir"
+  "Video çizilirken görünmez tarayıcı kapanırsa program yenisini açıp kaldığı yerden sürer",
+  "Harita videolarında az bellekli bilgisayarlarda durma sorunu için"
  ]
 }
