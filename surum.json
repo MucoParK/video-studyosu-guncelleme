@@ -1,12 +1,9 @@
 {
- "version": "0.6.6",
- "file": "VideoStudyosu-0.6.6.exe",
- "size": 9772261,
- "sha256": "f3a3f7979e88e43f36070a26049172135ce3352472058340b77e8ca6958af6a1",
+ "version": "0.6.7",
+ "file": "VideoStudyosu-0.6.7.exe",
+ "size": 9772890,
+ "sha256": "3257f8208cff022b3b9584ca30bd46550eb28e94ce67a929bfd4f53d8c3095fc",
  "notes": [
-  "Harita videolarında kış sona kadar sürer, kar yarıda kalkmaz",
-  "Asker sayacı kaybolmaz, bilinmeyen sayılar gizlenir",
-  "Savaşta ordular iç içe değil, karşı karşıya durur",
-  "Yarım gelen çizim yeniden yaptırılır, savaş yerinin adı iki kez yazılmaz"
+  "Harita videolarında kış bitip hikâye yaza geçince kar ekranda kalmaz"
  ]
 }
