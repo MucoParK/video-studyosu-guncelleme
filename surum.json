@@ -1,11 +1,9 @@
 {
- "version": "0.6.8",
- "file": "VideoStudyosu-0.6.8.exe",
- "size": 9771670,
- "sha256": "da79768072e101ce75117e875a17376986990138b28c6000aeb722e4b37ad4c8",
+ "version": "0.6.9",
+ "file": "VideoStudyosu-0.6.9.exe",
+ "size": 9772101,
+ "sha256": "aaf718fc68a2a3e3a69472e8c44960a7068a4b9b06fe794a83a207f65818a6c5",
  "notes": [
-  "Yeni konu kuralı: ünlü olay ve herkesin merak ettiği büyük soru, baştan sona anlatılır",
-  "Her konunun şu an izlenip izlenmediği küçük kanalların yeni videolarından ölçülür",
-  "Eski kurala göre seçilmiş konu önerileri artık gösterilmez"
+  "İngilizce büyük yazılarda I harfi artık noktalı İ olarak çıkmıyor"
  ]
 }
