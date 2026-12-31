@@ -1,9 +1,11 @@
 {
- "version": "0.6.7",
- "file": "VideoStudyosu-0.6.7.exe",
- "size": 9772890,
- "sha256": "3257f8208cff022b3b9584ca30bd46550eb28e94ce67a929bfd4f53d8c3095fc",
+ "version": "0.6.8",
+ "file": "VideoStudyosu-0.6.8.exe",
+ "size": 9771670,
+ "sha256": "da79768072e101ce75117e875a17376986990138b28c6000aeb722e4b37ad4c8",
  "notes": [
-  "Harita videolarında kış bitip hikâye yaza geçince kar ekranda kalmaz"
+  "Yeni konu kuralı: ünlü olay ve herkesin merak ettiği büyük soru, baştan sona anlatılır",
+  "Her konunun şu an izlenip izlenmediği küçük kanalların yeni videolarından ölçülür",
+  "Eski kurala göre seçilmiş konu önerileri artık gösterilmez"
  ]
 }
