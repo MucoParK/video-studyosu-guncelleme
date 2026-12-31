@@ -1,11 +1,11 @@
 {
- "version": "0.6.3",
- "file": "VideoStudyosu-0.6.3.exe",
- "size": 9763267,
- "sha256": "1c0e18516850e8c9f769ca52ba0a1ffd4516fb71ceefdb17f584b81350acca4e",
+ "version": "0.6.4",
+ "file": "VideoStudyosu-0.6.4.exe",
+ "size": 9763276,
+ "sha256": "bd084d77ae1ea87b780aa14f0e87adc2b0ee4cb98f9deab8ee9c36194ca43c09",
  "notes": [
-  "Harita ve belgesel videoları artık haritayla değil, yakın çizimlerle açılır",
-  "Başlık yazısı hikâye başlayınca gelir, ilk 30 saniyede arka plan bilgisi anlatılmaz",
-  "Yakın çekimde haritadaki figürler daha büyük"
+  "YouTube Studio'da değiştirdiğin başlık programda da görünür",
+  "Kısa videoların açıklamasına uzun videonun güncel başlığı yazılır",
+  "Studio'da yazdığın açıklama diğer dillere de çevrilir"
  ]
 }
