@@ -1,11 +1,12 @@
 {
- "version": "0.6.4",
- "file": "VideoStudyosu-0.6.4.exe",
- "size": 9763276,
- "sha256": "bd084d77ae1ea87b780aa14f0e87adc2b0ee4cb98f9deab8ee9c36194ca43c09",
+ "version": "0.6.5",
+ "file": "VideoStudyosu-0.6.5.exe",
+ "size": 9771067,
+ "sha256": "94a51a037fac7ba0a2a245d44bde771872f92ca23cfdd9b7fa2fe8c85508e5bc",
  "notes": [
-  "YouTube Studio'da değiştirdiğin başlık programda da görünür",
-  "Kısa videoların açıklamasına uzun videonun güncel başlığı yazılır",
-  "Studio'da yazdığın açıklama diğer dillere de çevrilir"
+  "Harita videoları yenilendi: renkli topraklar, net sınırlar, büyük ordu okları",
+  "Ağaçlar, dalgalar, surlu şehirler, kaleler, kamplar; kar yerde kalır",
+  "Savaşlar daha canlı, iki tarafın sayıları yan yana gösterilir",
+  "Cephe hattı, sur ve deniz mayınları çizilebilir, yazılar daha okunaklı"
  ]
 }
