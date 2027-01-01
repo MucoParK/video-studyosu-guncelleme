@@ -1,9 +1,12 @@
 {
- "version": "0.6.9",
- "file": "VideoStudyosu-0.6.9.exe",
- "size": 9772101,
- "sha256": "aaf718fc68a2a3e3a69472e8c44960a7068a4b9b06fe794a83a207f65818a6c5",
+ "version": "0.7.0",
+ "file": "VideoStudyosu-0.7.0.exe",
+ "size": 9794603,
+ "sha256": "1930cbc161dd1590290e90fa0b7717a452645d39ce27977b341cf0c00d3e3968",
  "notes": [
-  "İngilizce büyük yazılarda I harfi artık noktalı İ olarak çıkmıyor"
+  "Haritalarda gerçek bayraklar ve dönemin askerleri",
+  "Çizilen kişiler hareket ediyor, göz kırpıyor; ışık ve gölge eklendi",
+  "Savaşlar canlı: saflar yaklaşıyor, kaybeden geri çekiliyor",
+  "Harita limanlara ve kalelere kadar yaklaşabiliyor"
  ]
 }
