@@ -1,12 +1,11 @@
 {
- "version": "0.7.0",
- "file": "VideoStudyosu-0.7.0.exe",
- "size": 9794603,
- "sha256": "1930cbc161dd1590290e90fa0b7717a452645d39ce27977b341cf0c00d3e3968",
+ "version": "0.7.1",
+ "file": "VideoStudyosu-0.7.1.exe",
+ "size": 9795300,
+ "sha256": "dd6b2d3d753b95854b5b2edf45aae8918b5590d49939c1f1aa32b56659073003",
  "notes": [
-  "Haritalarda gerçek bayraklar ve dönemin askerleri",
-  "Çizilen kişiler hareket ediyor, göz kırpıyor; ışık ve gölge eklendi",
-  "Savaşlar canlı: saflar yaklaşıyor, kaybeden geri çekiliyor",
-  "Harita limanlara ve kalelere kadar yaklaşabiliyor"
+  "Geri alınan kale ilk sahibinin bayrağını taşır",
+  "Ordu haritadan çıkınca kampı da kalkar",
+  "Üst üste gelen ordu bayrakları ve adları birbirini örtmez"
  ]
 }
