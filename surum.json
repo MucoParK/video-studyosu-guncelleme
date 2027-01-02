@@ -1,11 +1,11 @@
 {
- "version": "0.7.1",
- "file": "VideoStudyosu-0.7.1.exe",
- "size": 9795300,
- "sha256": "dd6b2d3d753b95854b5b2edf45aae8918b5590d49939c1f1aa32b56659073003",
+ "version": "0.7.2",
+ "file": "VideoStudyosu-0.7.2.exe",
+ "size": 9795554,
+ "sha256": "79357b5ee6983538f4b71fbfd48862ced915d1d85f770a5c580a1403d7ed7b30",
  "notes": [
-  "Geri alınan kale ilk sahibinin bayrağını taşır",
-  "Ordu haritadan çıkınca kampı da kalkar",
-  "Üst üste gelen ordu bayrakları ve adları birbirini örtmez"
+  "Konu önerileri artık izlenmeyen benzer videoları da sayar",
+  "Her konuda küçük kanalların kaç videosunun tuttuğu yazar",
+  "Küçük kanallarda tutmayan konular elenir"
  ]
 }
